@@ -1,0 +1,8 @@
+.center {
+  text-align: center;
+}
+
+.center img {
+  display: inline-block;
+  margin: 0 10px; /* Adiciona um pequeno espaço entre as duas imagens */
+}
